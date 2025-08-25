@@ -19,8 +19,8 @@ from .powerdriver import ManualPowerDriver, ExternalPowerDriver, \
                          SiSPMPowerDriver, NetworkPowerDriver, \
                          PDUDaemonDriver
 from .usbloader import MXSUSBDriver, IMXUSBDriver, BDIMXUSBDriver, \
-                       RKUSBDriver, SamsungUSBDriver, SunxiUSBDriver, \
-                       TegraUSBDriver, UUUDriver
+                       RKUSBDriver, RKUSBMaskromDriver, SamsungUSBDriver, \
+                       SunxiUSBDriver, TegraUSBDriver, UUUDriver
 from .usbsdmuxdriver import USBSDMuxDriver
 from .usbsdwiredriver import USBSDWireDriver
 from .usbsdwire3driver import USBSDWire3Driver
